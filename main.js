@@ -13665,7 +13665,35 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "\u0637\u0644\u0628 \u0646\u0627\u0642\u0635 \u0627\u0644\u0645\u0633\u062A\u0646\u062F\u0627\u062A \u064A\u064F\u0639\u0627\u062F \u0625\u0644\u064A\u0643\u060C \u0648\u0627\u0644\u0648\u0642\u062A \u064A\u0636\u064A\u0639 \u0645\u0646 \u062C\u062F\u064A\u062F.",
       "\u0627\u062E\u062A\u064A\u0627\u0631 \xAB\u0628\u062F\u0648\u0646 \u0645\u0642\u0627\u0631\u0646\u0629 \u062A\u0641\u0635\u064A\u0644\u064A\u0629 \u0644\u0644\u0645\u0646\u0647\u062C\xBB \u064A\u0633\u0631\u0651\u0639 \u0648\u064A\u0642\u0644\u0644 \u0627\u0644\u062A\u0631\u062C\u0645\u0629\u060C \u0644\u0643\u0646\u0647 \u0642\u062F \u064A\u064F\u0636\u0639\u0641 \u0645\u0648\u0642\u0641\u0643 \u0641\u064A \u062A\u062D\u062F\u064A\u062F \u0627\u0644\u0646\u0642\u0635."
     ],
+    help: {
+      label: "\u0642\u0628\u0644 \u0623\u0646 \u062A\u062A\u0642\u062F\u0645",
+      heading: "\u0645\u0633\u0627\u0639\u062F\u0629 \u0645\u062C\u0627\u0646\u064A\u0629 \u0641\u064A \u0627\u0644\u0642\u0627\u0647\u0631\u0629\u060C \u0648\u0637\u0631\u064A\u0642 \u062A\u0643\u0633\u0628 \u0645\u0646\u0647 \u0623\u062B\u0646\u0627\u0621 \u0625\u062A\u0645\u0627\u0645 \u0627\u0644\u0645\u0639\u0627\u062F\u0644\u0629",
+      items: [
+        {
+          label: "\u0627\u0633\u062A\u0634\u0627\u0631\u0629 \u0645\u062C\u0627\u0646\u064A\u0629 \u0641\u064A \u0627\u0644\u0642\u0627\u0647\u0631\u0629",
+          body: "ProRecognition \u062F\u0627\u062E\u0644 \u0627\u0644\u063A\u0631\u0641\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0644\u0644\u0635\u0646\u0627\u0639\u0629 \u0648\u0627\u0644\u062A\u062C\u0627\u0631\u0629\u060C 21 \u0634\u0627\u0631\u0639 \u0633\u0644\u064A\u0645\u0627\u0646 \u0623\u0628\u0627\u0638\u0629\u060C \u0627\u0644\u0645\u0647\u0646\u062F\u0633\u064A\u0646\u060C \u0627\u0644\u0642\u0627\u0647\u0631\u0629\u060C \u0648\u062A\u0642\u062F\u0645 \u0627\u0633\u062A\u0634\u0627\u0631\u0629 \u0645\u062C\u0627\u0646\u064A\u0629 \u0644\u0644\u0645\u062A\u0642\u062F\u0645\u064A\u0646 \u0627\u0644\u0645\u0635\u0631\u064A\u064A\u0646: \u062A\u062D\u062F\u062F \u0627\u0644\u0645\u0647\u0646\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0627\u0644\u0645\u0631\u062C\u0639\u064A\u0629 \u0627\u0644\u062A\u064A \u062A\u0642\u0627\u0628\u0644 \u0634\u0647\u0627\u062F\u062A\u0643\u060C \u0648\u0627\u0644\u062C\u0647\u0629 \u0627\u0644\u062A\u064A \u062A\u0642\u0631\u0631 \u0641\u064A \u0645\u0644\u0641\u0643\u060C \u0648\u0627\u0644\u0645\u0633\u062A\u0646\u062F\u0627\u062A \u0627\u0644\u0646\u0627\u0642\u0635\u0629\u060C \u0642\u0628\u0644 \u0623\u0646 \u062A\u0631\u0633\u0644 \u0623\u064A \u0634\u064A\u0621. \u0627\u0644\u0632\u064A\u0627\u0631\u0629 \u0628\u0645\u0648\u0639\u062F \u0645\u0633\u0628\u0642\u060C \u0648\u064A\u0631\u062F\u0648\u0646 \u0639\u0644\u0649 \u0627\u0644\u0647\u0627\u062A\u0641 \u0648\u0627\u0644\u0628\u0631\u064A\u062F. \u0627\u0644\u0645\u0634\u0631\u0648\u0639 \u0645\u0645\u0648\u0644 \u0645\u0646 \u0627\u0644\u0648\u0632\u0627\u0631\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0644\u0644\u0623\u0633\u0631\u0629 \u0648\u064A\u0639\u0645\u0644 \u062D\u062A\u0649 \u0646\u0647\u0627\u064A\u0629 2027.",
+          url: "https://aegypten.ahk.de/en/services/recognition-of-foreign-qualifications-in-germany",
+          link: "ProRecognition \u0641\u064A \u0627\u0644\u063A\u0631\u0641\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629"
+        },
+        {
+          label: "\u0639\u0645\u0644 \u0623\u0648\u0644 \u0623\u062B\u0646\u0627\u0621 \u0625\u062A\u0645\u0627\u0645 \u0627\u0644\u0645\u0639\u0627\u062F\u0644\u0629",
+          body: "\u0645\u0639\u0647\u062F \u0627\u0644\u0623\u0634\u0639\u0629 \u0641\u064A \u0645\u0633\u062A\u0634\u0641\u0649 \u062C\u0627\u0645\u0639\u0629 \u0625\u064A\u0633\u0646 \u064A\u062F\u064A\u0631 MTR International \u0644\u0641\u0646\u064A\u064A \u0627\u0644\u0623\u0634\u0639\u0629 \u0627\u0644\u0623\u062C\u0627\u0646\u0628. \u0627\u0644\u0634\u0631\u0648\u0637 \u0647\u064A \u0646\u0641\u0633 \u0637\u0631\u064A\u0642 NRW \u0627\u0644\u0630\u064A \u062A\u0634\u0631\u062D\u0647 \u0627\u0644\u0635\u0641\u062D\u0629: \u0634\u0647\u0627\u062F\u0629 MTR \u0643\u0627\u0645\u0644\u0629 \u0648\u062E\u0628\u0631\u0629 \u0639\u0645\u0644\u064A\u0629\u060C \u0648Defizitbescheid \u0645\u0646 Bezirksregierung M\xFCnster\u060C \u0648\u0623\u0644\u0645\u0627\u0646\u064A\u0629 B2 \u0648\u064A\u0641\u0636\u0644\u0648\u0646 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0627\u0644\u0637\u0628\u064A\u0629. \u064A\u0642\u0628\u0644\u0648\u0646\u0643 \u0648\u064A\u0633\u0646\u062F\u0648\u0646\u0643 \u0641\u064A \u0628\u0642\u064A\u0629 \u0625\u062C\u0631\u0627\u0621\u0627\u062A \u0627\u0644\u0645\u0639\u0627\u062F\u0644\u0629 \u0628\u062F\u0644 \u0623\u0646 \u062A\u0646\u062A\u0638\u0631 \u0627\u0646\u062A\u0647\u0627\u0621\u0647\u0627.",
+          url: "https://radiologie.uk-essen.de/mtr-international/",
+          link: "MTR International\u060C \u0625\u064A\u0633\u0646"
+        },
+        {
+          label: "\u0627\u0644\u062A\u062D\u0636\u064A\u0631 \u0644\u0644\u0627\u0645\u062A\u062D\u0627\u0646\u060C \u0648\u0645\u0646 \u064A\u062F\u0641\u0639",
+          body: "\u0645\u0631\u0643\u0632 BZPG \u0641\u064A \u0622\u062E\u0646 \u064A\u062D\u0636\u0651\u0631 \u0627\u0644\u0645\u062A\u0642\u062F\u0645\u064A\u0646 \u0644\u0627\u0645\u062A\u062D\u0627\u0646 Eignungs- und Kenntnispr\xFCfung \u0641\u064A MTR \u062B\u0645 \u064A\u062C\u0631\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646: 260 \u0633\u0627\u0639\u0629 \u062A\u0639\u0644\u064A\u0645 \u0639\u0646 \u0628\u0639\u062F \u062B\u0644\u0627\u062B\u0629 \u0623\u064A\u0627\u0645 \u0641\u064A \u0627\u0644\u0623\u0633\u0628\u0648\u0639\u060C \u0648\u0627\u0644\u062C\u0632\u0621 \u0627\u0644\u0639\u0645\u0644\u064A \u0639\u0646\u062F \u0635\u0627\u062D\u0628 \u0627\u0644\u0639\u0645\u0644\u060C \u0648\u0627\u0644\u0645\u062F\u0629 \u0627\u0644\u0625\u062C\u0645\u0627\u0644\u064A\u0629 \u0623\u0631\u0628\u0639\u0629 \u0625\u0644\u0649 \u0633\u062A\u0629 \u0623\u0634\u0647\u0631. \u0627\u0644\u062F\u0648\u0631\u0629 \u0645\u0639\u062A\u0645\u062F\u0629 AZAV\u060C \u0641\u064A\u0645\u0643\u0646 \u0644\u0640 Agentur f\xFCr Arbeit \u062A\u063A\u0637\u064A\u0629 \u062A\u0643\u0644\u0641\u062A\u0647\u0627 \u0628\u0640 Bildungsgutschein. \u0631\u0633\u0645 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0646\u0641\u0633\u0647 \u064A\u064F\u062D\u062F\u062F \u0641\u064A Defizitbescheid\u060C \u0623\u0645\u0627 \u0627\u0644\u062A\u062D\u0636\u064A\u0631 \u062D\u0648\u0644\u0647 \u0641\u064A\u0645\u0643\u0646 \u062A\u0645\u0648\u064A\u0644\u0647.",
+          url: "https://bzpg.de/ueber-das-bzpg/anpassungsmassnahmen/",
+          link: "BZPG \u0622\u062E\u0646"
+        }
+      ]
+    },
     sources: [
+      { label: "ProRecognition \u0641\u064A \u0627\u0644\u063A\u0631\u0641\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629\u060C \u0627\u0633\u062A\u0634\u0627\u0631\u0629 \u0645\u062C\u0627\u0646\u064A\u0629 \u0644\u0644\u0645\u0639\u0627\u062F\u0644\u0629 \u0641\u064A \u0627\u0644\u0642\u0627\u0647\u0631\u0629", url: "https://aegypten.ahk.de/en/services/recognition-of-foreign-qualifications-in-germany" },
+      { label: "MTR International\u060C \u0645\u0639\u0647\u062F \u0627\u0644\u0623\u0634\u0639\u0629 \u0641\u064A \u0645\u0633\u062A\u0634\u0641\u0649 \u062C\u0627\u0645\u0639\u0629 \u0625\u064A\u0633\u0646", url: "https://radiologie.uk-essen.de/mtr-international/" },
+      { label: "BZPG \u0622\u062E\u0646\u060C \u062F\u0648\u0631\u0627\u062A \u062A\u062D\u0636\u064A\u0631 MTR \u0644\u0627\u0645\u062A\u062D\u0627\u0646 Eignungs- und Kenntnispr\xFCfung", url: "https://bzpg.de/ueber-das-bzpg/anpassungsmassnahmen/" },
+      { label: "\u062A\u0645\u0648\u064A\u0644 ProRecognition \u0645\u0646 BMBFSFJ \u062D\u062A\u0649 \u0646\u0647\u0627\u064A\u0629 2027", url: "https://www.anerkennung-in-deutschland.de/html/de/pro/prorecognition.php" },
       { label: "ZAG-PuG\u060C Bezirksregierung M\xFCnster", url: "https://www.brms.nrw.de/themen/gesundheit-und-soziales/zentrale-anerkennungsstelle-fuer-gesundheitsberufe/zag-pug" },
       { label: "\u0646\u0645\u0648\u0630\u062C \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0645\u0630\u0643\u0631\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 (\u0623\u0643\u062A\u0648\u0628\u0631 2026)", url: "https://www.brms.nrw.de/system/files/media/document/file/241_antrag_und_merkblatt_ds_v7_2026-10-31.pdf" },
       { label: "TV\xF6D-VKA\u060C \u062C\u062F\u0648\u0644 \u0627\u0644\u0623\u062C\u0648\u0631 2026", url: "https://oeffentlicher-dienst.info/c/t/rechner/tvoed/vka?id=tvoed-vka-2026&matrix=1" }
@@ -14956,7 +14984,35 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       "An incomplete application is returned to you, and the clock starts again.",
       "Choosing the route without a detailed curriculum comparison is faster and cheaper on translation, but it can weaken your position when they decide what your gaps are."
     ],
+    help: {
+      label: "Before you apply",
+      heading: "Free help in Cairo, and a way to earn while you finish",
+      items: [
+        {
+          label: "Free counselling in Cairo",
+          body: "ProRecognition sits inside the German-Arab Chamber of Industry and Commerce, 21 Soliman Abaza St, Mohandessin, Cairo, and advises Egyptian applicants free of charge. They work out which German reference profession matches your degree, which office decides your case, and which documents are still missing, before you post anything. Visits are by appointment, and they answer by phone and email. The project is funded by the German family ministry and runs to the end of 2027.",
+          url: "https://aegypten.ahk.de/en/services/recognition-of-foreign-qualifications-in-germany",
+          link: "ProRecognition at AHK Egypt"
+        },
+        {
+          label: "A first job while the recognition finishes",
+          body: "The radiology institute at Essen University Hospital runs MTR International for foreign radiographers. The conditions are the same NRW route this page describes: a completed MTR qualification and work experience, a Defizitbescheid from Bezirksregierung Munster, and B2 German, medical German preferred. They take you on and support you through the rest of the recognition instead of waiting for it to end.",
+          url: "https://radiologie.uk-essen.de/mtr-international/",
+          link: "MTR International, Essen"
+        },
+        {
+          label: "Exam preparation, and who pays for it",
+          body: "BZPG Aachen prepares MTR applicants for the Eignungs- und Kenntnispr\xFCfung and then runs the exam: 260 hours of online teaching three days a week, the practical part at your employer, four to six months in total. The course is AZAV-certified, so the Agentur fuer Arbeit can cover it with a Bildungsgutschein. The exam fee itself is set in your Defizitbescheid, but the preparation around it can be funded.",
+          url: "https://bzpg.de/ueber-das-bzpg/anpassungsmassnahmen/",
+          link: "BZPG Aachen"
+        }
+      ]
+    },
     sources: [
+      { label: "ProRecognition at AHK Egypt, free recognition counselling in Cairo", url: "https://aegypten.ahk.de/en/services/recognition-of-foreign-qualifications-in-germany" },
+      { label: "MTR International, Institut fuer Diagnostische und Interventionelle Radiologie, Universitaetsklinikum Essen", url: "https://radiologie.uk-essen.de/mtr-international/" },
+      { label: "BZPG Aachen, MTR preparation courses for the Eignungs- und Kenntnispruefung", url: "https://bzpg.de/ueber-das-bzpg/anpassungsmassnahmen/" },
+      { label: "ProRecognition funded by BMBFSFJ to the end of 2027", url: "https://www.anerkennung-in-deutschland.de/html/de/pro/prorecognition.php" },
       { label: "ZAG-PuG, Bezirksregierung Munster", url: "https://www.brms.nrw.de/themen/gesundheit-und-soziales/zentrale-anerkennungsstelle-fuer-gesundheitsberufe/zag-pug" },
       { label: "Official application form and notes, October 2026", url: "https://www.brms.nrw.de/system/files/media/document/file/241_antrag_und_merkblatt_ds_v7_2026-10-31.pdf" },
       { label: "TVoD-VKA pay table 2026", url: "https://oeffentlicher-dienst.info/c/t/rechner/tvoed/vka?id=tvoed-vka-2026&matrix=1" }
@@ -16792,6 +16848,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { className: "rt-egp-link", href: USD_EGP.url, target: "_blank", rel: "noreferrer", children: t.egpSource })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.stepsLabel, heading: t.stepsHeading, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Go, { items: c.steps }) }),
+      c.help ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: c.help.label, heading: c.help.heading, children: c.help.items.map((h2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Ko, { title: h2.label, tone: "note", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(zo, { children: h2.body }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(zo, { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(nn, { href: h2.url, children: h2.link }) })
+      ] }, h2.url)) }) : null,
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.docsLabel, heading: t.docsHeading, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { items: c.docs }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.examLabel, heading: t.examHeading, children: c.exam ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Qe2, { items: [
         { label: t.thExam, value: c.exam.name },
