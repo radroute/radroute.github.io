@@ -12537,6 +12537,164 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/photos/band-art.png
   var band_art_default = "./assets/64G2KN65.jpg";
 
+  // src/photos/countries/australia.jpg
+  var australia_default = "./assets/I4MUSDPZ.jpg";
+
+  // src/photos/countries/canada.jpg
+  var canada_default = "./assets/U62O67VD.jpg";
+
+  // src/photos/countries/germany.jpg
+  var germany_default = "./assets/4VY2R7GP.jpg";
+
+  // src/photos/countries/ireland.jpg
+  var ireland_default = "./assets/Q6OSG4ME.jpg";
+
+  // src/photos/countries/kuwait.jpg
+  var kuwait_default = "./assets/XRPVKJBJ.jpg";
+
+  // src/photos/countries/malta.jpg
+  var malta_default = "./assets/H4RWGY6L.jpg";
+
+  // src/photos/countries/new-zealand.jpg
+  var new_zealand_default = "./assets/XHACS2VR.jpg";
+
+  // src/photos/countries/oman.jpg
+  var oman_default = "./assets/ZJQ7SVXU.jpg";
+
+  // src/photos/countries/qatar.jpg
+  var qatar_default = "./assets/ZJERKOEK.jpg";
+
+  // src/photos/countries/saudi.jpg
+  var saudi_default = "./assets/BM4KE4L3.jpg";
+
+  // src/photos/countries/singapore.jpg
+  var singapore_default = "./assets/PGDQ5ULN.jpg";
+
+  // src/photos/countries/uae.jpg
+  var uae_default = "./assets/LHWB7N37.jpg";
+
+  // src/photos/countries/uk.jpg
+  var uk_default = "./assets/KIOBQOAG.jpg";
+
+  // src/photos/countries/usa.jpg
+  var usa_default = "./assets/5IYNAGWT.jpg";
+
+  // src/countryPhotos.ts
+  var COUNTRY_PHOTOS = {
+    "australia": {
+      src: australia_default,
+      alt: { en: "Melbourne skyline", ar: "\u0623\u0641\u0642 \u0645\u062F\u064A\u0646\u0629 \u0645\u0644\u0628\u0648\u0631\u0646" },
+      author: "Melbpal",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg"
+    },
+    "canada": {
+      src: canada_default,
+      alt: { en: "Toronto skyline at dusk", ar: "\u0623\u0641\u0642 \u062A\u0648\u0631\u0648\u0646\u062A\u0648 \u0639\u0646\u062F \u0627\u0644\u063A\u0631\u0648\u0628" },
+      author: "Jchmrt",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg"
+    },
+    "germany": {
+      src: germany_default,
+      alt: { en: "Charit\xE9 hospital campus, Berlin", ar: "\u062D\u0631\u0645 \u0645\u0633\u062A\u0634\u0641\u0649 \u0634\u0627\u0631\u064A\u062A\u064A\u0647 \u0641\u064A \u0628\u0631\u0644\u064A\u0646" },
+      author: "J\xF6rg Z\xE4gel",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Campus_Charite_Mitte,_Lehrgebaeude_Psychiatrische_Klinik_und_Nervenklinik.jpg"
+    },
+    "ireland": {
+      src: ireland_default,
+      alt: { en: "Mater Misericordiae University Hospital, Dublin", ar: "\u0645\u0633\u062A\u0634\u0641\u0649 \u0645\u0627\u062A\u0631 \u0645\u064A\u0632\u0631\u064A\u0643\u0648\u0631\u062F\u064A\u0627 \u0627\u0644\u062C\u0627\u0645\u0639\u064A \u0641\u064A \u062F\u0628\u0644\u0646" },
+      author: "O'Dea",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Mater_Hospital.jpg"
+    },
+    "kuwait": {
+      src: kuwait_default,
+      alt: { en: "Kuwait City skyline", ar: "\u0623\u0641\u0642 \u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u0643\u0648\u064A\u062A" },
+      author: "Zairon",
+      licence: "CC BY 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg"
+    },
+    "malta": {
+      src: malta_default,
+      alt: { en: "Msida creek, where Mater Dei Hospital stands", ar: "\u062E\u0644\u064A\u062C \u0645\u0633\u064A\u062F\u0627 \u062D\u064A\u062B \u064A\u0642\u0639 \u0645\u0633\u062A\u0634\u0641\u0649 \u0645\u0627\u062A\u0631 \u062F\u064A" },
+      author: "Berthold Werner",
+      licence: "CC BY-SA 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+      page: "https://commons.wikimedia.org/wiki/File:Malta_Msida_BW_2011-10-07_15-58-38.JPG"
+    },
+    "new-zealand": {
+      src: new_zealand_default,
+      alt: { en: "Auckland skyline seen from Devonport", ar: "\u0623\u0641\u0642 \u0623\u0648\u0643\u0644\u0627\u0646\u062F \u0643\u0645\u0627 \u064A\u0638\u0647\u0631 \u0645\u0646 \u062F\u064A\u0641\u0648\u0646\u0628\u0648\u0631\u062A" },
+      author: "DXR",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Auckland_Skyline_as_seen_from_Devonport_20100128_3.jpg"
+    },
+    "oman": {
+      src: oman_default,
+      alt: { en: "Al Alam Palace, Muscat", ar: "\u0642\u0635\u0631 \u0627\u0644\u0639\u0644\u0645 \u0641\u064A \u0645\u0633\u0642\u0637" },
+      author: "Tristan",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0",
+      page: "https://commons.wikimedia.org/wiki/File:Al_Alam_Palace.jpg"
+    },
+    "qatar": {
+      src: qatar_default,
+      alt: { en: "Doha skyline", ar: "\u0623\u0641\u0642 \u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u062F\u0648\u062D\u0629" },
+      author: "Zairon",
+      licence: "CC BY 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Doha_Skyline_10.jpg"
+    },
+    "saudi": {
+      src: saudi_default,
+      alt: { en: "Riyadh skyline", ar: "\u0623\u0641\u0642 \u0645\u062F\u064A\u0646\u0629 \u0627\u0644\u0631\u064A\u0627\u0636" },
+      author: "B.alotaby",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg"
+    },
+    "singapore": {
+      src: singapore_default,
+      alt: { en: "National Heart Centre, Singapore", ar: "\u0627\u0644\u0645\u0631\u0643\u0632 \u0627\u0644\u0648\u0637\u0646\u064A \u0644\u0644\u0642\u0644\u0628 \u0641\u064A \u0633\u0646\u063A\u0627\u0641\u0648\u0631\u0629" },
+      author: "Choo Yut Shing",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0",
+      page: "https://commons.wikimedia.org/wiki/File:National_Heart_Centre_Singapore.jpg"
+    },
+    "uae": {
+      src: uae_default,
+      alt: { en: "Dubai skyline with the Burj Khalifa", ar: "\u0623\u0641\u0642 \u062F\u0628\u064A \u0645\u0639 \u0628\u0631\u062C \u062E\u0644\u064A\u0641\u0629" },
+      author: "Tim Reckmann from Hamm, Deutschland",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0",
+      page: "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg"
+    },
+    "uk": {
+      src: uk_default,
+      alt: { en: "St Thomas' Hospital and the Thames, London", ar: "\u0645\u0633\u062A\u0634\u0641\u0649 \u0633\u0627\u0646\u062A \u062A\u0648\u0645\u0627\u0633 \u0648\u0646\u0647\u0631 \u0627\u0644\u062A\u0627\u064A\u0645\u0632 \u0641\u064A \u0644\u0646\u062F\u0646" },
+      author: "\u0412\u0432\u043B\u0430\u0441\u0435\u043D\u043A\u043E",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:View_from_Vauxhall_Bridge_-_Victoria_Tower,_Millbank_Tower,_London_Eye,_Lambeth_Bridge,_St_Thomas%27_Hospital,_Lambeth_Palace.jpg"
+    },
+    "usa": {
+      src: usa_default,
+      alt: { en: "Massachusetts General Hospital, Boston", ar: "\u0645\u0633\u062A\u0634\u0641\u0649 \u0645\u0627\u0633\u0627\u062A\u0634\u0648\u0633\u062A\u0633 \u0627\u0644\u0639\u0627\u0645 \u0641\u064A \u0628\u0648\u0633\u0637\u0646" },
+      author: "Kenneth C. Zirkel",
+      licence: "CC BY 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/4.0",
+      page: "https://commons.wikimedia.org/wiki/File:Massachusetts_General_Hospital_main_entrance.jpg"
+    }
+  };
+
   // src/photos/flags/us.svg
   var us_default = "./assets/63CLWY2M.svg";
 
@@ -16574,6 +16732,25 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       j.note ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: t.jobsNoteTitle, tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(zo, { children: j.note[lang] }) }) : null
     ] });
   }
+  function CountryPhoto({ c }) {
+    const { lang } = (0, import_react30.useContext)(Ctx);
+    const p = COUNTRY_PHOTOS[c.id];
+    if (!p) return /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "rt-band", src: band_art_default, alt: lang === "ar" ? "\u0631\u0633\u0645 \u062A\u0648\u0636\u064A\u062D\u064A \u0644\u063A\u0631\u0641\u0629 \u062A\u0635\u0648\u064A\u0631 \u0645\u0642\u0637\u0639\u064A" : "Illustration of an imaging suite" });
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("figure", { className: "rt-photo", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "rt-band", src: p.src, alt: p.alt[lang], loading: "lazy", decoding: "async" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("figcaption", { className: "rt-photo-credit", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+          lang === "ar" ? "\u0635\u0648\u0631\u0629:" : "Photo:",
+          " ",
+          p.author
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: " \xB7 " }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: p.licenceUrl, target: "_blank", rel: "noreferrer", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: p.licence }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: " \xB7 " }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: p.page, target: "_blank", rel: "noreferrer", children: lang === "ar" ? "\u0648\u064A\u0643\u064A\u0645\u064A\u062F\u064A\u0627 \u0643\u0648\u0645\u0646\u0632" : "Wikimedia Commons" })
+      ] })
+    ] });
+  }
   function CountryPage({ c }) {
     const { lang, t } = (0, import_react30.useContext)(Ctx);
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
@@ -16591,7 +16768,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           intro: c.summary
         }
       ),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "rt-band", src: band_art_default, alt: lang === "ar" ? "\u0631\u0633\u0645 \u062A\u0648\u0636\u064A\u062D\u064A \u0644\u063A\u0631\u0641\u0629 \u062A\u0635\u0648\u064A\u0631 \u0645\u0642\u0637\u0639\u064A" : "Illustration of an imaging suite" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(CountryPhoto, { c }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Ko, { title: t.openTitle, tone: c.verdict === "closed" ? "danger" : "note", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(zo, { children: c.verdictNote }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(zo, { children: [

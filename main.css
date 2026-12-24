@@ -5672,6 +5672,29 @@ body {
     height: 190px;
   }
 }
+.rt-photo {
+  margin: 10px 0 14px;
+}
+.rt-photo .rt-band {
+  margin: 0;
+  height: 150px;
+  object-position: 50% 50%;
+}
+@media (min-width: 768px) {
+  .rt-photo .rt-band {
+    height: 230px;
+  }
+}
+.rt-photo-credit {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ds-ink-2);
+}
+.rt-photo-credit a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
 .rt-jobs {
   list-style: none;
   margin: 0;
@@ -6526,6 +6549,7 @@ html[dir=rtl] .rt-ax-tag {
   .rt-crumb,
   .rt-chips,
   .rt-band,
+  .rt-photo,
   .rt-hero-img,
   .rt-ctas,
   .rt-noprint,
