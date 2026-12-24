@@ -15589,19 +15589,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   var FIT = {
     usa: { budgetUSD: 3e4, lang: "ielts65", salaryUSD: 80110, livingUSD: 4609, months: 42 },
-    canada: { budgetUSD: 4900, lang: "ielts65", salaryUSD: 61150, livingUSD: 2486, months: 17 },
-    australia: { budgetUSD: 6500, lang: "ielts7", salaryUSD: 51450, livingUSD: 2985, months: 21, years: 2 },
-    "new-zealand": { budgetUSD: 4100, lang: "ielts7", salaryUSD: 45360, livingUSD: 2151, months: 11 },
-    uk: { budgetUSD: 5800, lang: "ielts7", salaryUSD: 41050, livingUSD: 3562, months: 7 },
-    germany: { budgetUSD: 3200, lang: "b2de", salaryUSD: 42310, livingUSD: 1739, months: 24 },
-    ireland: { budgetUSD: 3200, lang: "ielts7", salaryUSD: 47630, livingUSD: 3249, months: 7 },
-    singapore: { budgetUSD: 4600, lang: "none", salaryUSD: 43890, livingUSD: 3456, months: 5 },
-    malta: { budgetUSD: 3200, lang: "none", salaryUSD: 33170, livingUSD: 2119, months: null },
-    uae: { budgetUSD: 2200, lang: "none", salaryUSD: 35640, livingUSD: 2650, months: 4 },
-    saudi: { budgetUSD: 1600, lang: "none", salaryUSD: 30780, livingUSD: 1831, months: 4 },
-    qatar: { budgetUSD: 1600, lang: "none", salaryUSD: 35640, livingUSD: 2032, months: 3 },
-    kuwait: { budgetUSD: 1600, lang: "none", salaryUSD: 21450, livingUSD: 1544, months: 3 },
-    oman: { budgetUSD: 1600, lang: "none", salaryUSD: 21840, livingUSD: 1417, months: 4, years: 2 }
+    canada: { budgetUSD: 4929, lang: "ielts65", salaryUSD: 61508, livingUSD: 2501, months: 17 },
+    australia: { budgetUSD: 6501, lang: "ielts7", salaryUSD: 51460, livingUSD: 2986, months: 21, years: 2 },
+    "new-zealand": { budgetUSD: 4120, lang: "ielts7", salaryUSD: 45581, livingUSD: 2161, months: 11 },
+    uk: { budgetUSD: 5805, lang: "ielts7", salaryUSD: 41085, livingUSD: 3565, months: 7 },
+    germany: { budgetUSD: 3198, lang: "b2de", salaryUSD: 42281, livingUSD: 1738, months: 24 },
+    ireland: { budgetUSD: 3198, lang: "ielts7", salaryUSD: 47598, livingUSD: 3247, months: 7 },
+    singapore: { budgetUSD: 4609, lang: "none", salaryUSD: 43974, livingUSD: 3463, months: 5 },
+    malta: { budgetUSD: 3198, lang: "none", salaryUSD: 33145, livingUSD: 2117, months: null },
+    uae: { budgetUSD: 2181, lang: "none", salaryUSD: 35339, livingUSD: 2628, months: 4 },
+    saudi: { budgetUSD: 1620, lang: "none", salaryUSD: 31171, livingUSD: 1854, months: 4 },
+    qatar: { budgetUSD: 1572, lang: "none", salaryUSD: 35027, livingUSD: 1997, months: 3 },
+    kuwait: { budgetUSD: 1613, lang: "none", salaryUSD: 21621, livingUSD: 1556, months: 3 },
+    oman: { budgetUSD: 1600, lang: "none", salaryUSD: 21833, livingUSD: 1417, months: 4, years: 2 }
   };
   var LANG_LABEL = {
     none: { en: "No language test", ar: "\u0628\u062F\u0648\u0646 \u0627\u0645\u062A\u062D\u0627\u0646 \u0644\u063A\u0629" },
@@ -15666,6 +15666,31 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     en: "Estimated total for the documents alone: EGP 6,000 to 15,000, depending on the number of pages and embassies.",
     ar: "\u062A\u0642\u062F\u064A\u0631 \u0625\u062C\u0645\u0627\u0644\u064A \u0627\u0644\u0648\u062B\u0627\u0626\u0642 \u0648\u062D\u062F\u0647\u0627: 6,000 \u0625\u0644\u0649 15,000 \u062C\u0646\u064A\u0647\u060C \u062D\u0633\u0628 \u0639\u062F\u062F \u0627\u0644\u0623\u0648\u0631\u0627\u0642 \u0648\u0639\u062F\u062F \u0627\u0644\u0633\u0641\u0627\u0631\u0627\u062A."
   };
+  var EGYPT_PAY = {
+    monthlyEGP: 1e4,
+    sources: [
+      { en: "Cairo listing, EGP 9,000 to 13,000 a month", ar: "\u0625\u0639\u0644\u0627\u0646 \u0641\u064A \u0627\u0644\u0642\u0627\u0647\u0631\u0629\u060C 9,000 \u0625\u0644\u0649 13,000 \u062C\u0646\u064A\u0647\u064B\u0627 \u0634\u0647\u0631\u064A\u064B\u0627", url: "https://wastetak.com/job/radiologist-technician-HbLa" },
+      { en: "Paylab salary survey, lowest tenth EGP 9,928", ar: "\u0645\u0633\u062D \u0631\u0648\u0627\u062A\u0628 Paylab\u060C \u0623\u062F\u0646\u0649 \u0634\u0631\u064A\u062D\u0629 9,928 \u062C\u0646\u064A\u0647\u064B\u0627", url: "https://www.paylab.com/eg/salaryinfo/medicine-social-care/radiographer" }
+    ]
+  };
+  var NO_TAX = ["uae", "saudi", "qatar", "kuwait", "oman"];
+
+  // src/rates.ts
+  var USD_EGP = {
+    sell: 53.9283,
+    buy: 53.8283,
+    date: { en: "24 December 2026", ar: "24 \u062F\u064A\u0633\u0645\u0628\u0631 2026" },
+    rateText: { en: "53.93", ar: "53.93" },
+    source: "Central Bank of Egypt",
+    url: "https://www.cbe.org.eg/en/economic-research/statistics/markets/exchange-rates"
+  };
+  var egp = (usd2) => Math.round(usd2 * USD_EGP.sell);
+  var group = (n) => n.toLocaleString("en-US");
+  var egpText = (usd2, lang) => {
+    const v = group(egp(usd2));
+    return lang === "ar" ? `${v} \u062C\u0646\u064A\u0647\u064B\u0627` : `EGP ${v}`;
+  };
+  var egpAmount = (v, lang) => lang === "ar" ? `${group(Math.round(v))} \u062C\u0646\u064A\u0647\u064B\u0627` : `EGP ${group(Math.round(v))}`;
 
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
@@ -15698,6 +15723,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       thTime: "Time",
       thTimeEst: "Time (est.)",
       thCover: "Covers living",
+      egpLabel: "In Egyptian pounds",
+      egpNote: (rate, date) => `Egyptian pounds at the Central Bank of Egypt sell rate of ${rate} on ${date}. The rate moves, so check it before you budget.`,
+      egpSource: "Central Bank of Egypt rate",
+      axTitle: "Against Egypt",
+      axMult: (n) => `\xD7${n} what a radiographer earns in Egypt`,
+      axEgypt: (v) => `Egypt: ${v} a month`,
+      axLeft: "Left each month after living costs there",
+      axShort: "Short each month after living costs there",
+      axBeforeTax: "Before tax.",
+      axNoTax: "No income tax on salary here, so this is what arrives.",
+      axLowTax: "Income tax here is low.",
+      axBase: "The Egyptian figure is the floor of what Cairo hospitals advertise and of the salary survey. No official scale for the role is published, so this is a floor, not an average.",
+      axSrc: "Egypt sources",
       sortBy: "Sort by",
       sortHint: "Tap a column heading to sort, and again to reverse it.",
       sortAsc: "Low to high",
@@ -15910,6 +15948,19 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       timeHeading: "\u0627\u0644\u062C\u062F\u0648\u0644 \u0627\u0644\u0632\u0645\u0646\u064A",
       thTimeEst: "\u0627\u0644\u0648\u0642\u062A (\u062A\u0642\u062F\u064A\u0631\u064A)",
       thCover: "\u064A\u063A\u0637\u064A \u0627\u0644\u0645\u0639\u064A\u0634\u0629",
+      egpLabel: "\u0628\u0627\u0644\u062C\u0646\u064A\u0647 \u0627\u0644\u0645\u0635\u0631\u064A",
+      egpNote: (rate, date) => `\u0627\u0644\u062C\u0646\u064A\u0647 \u0627\u0644\u0645\u0635\u0631\u064A \u0628\u0633\u0639\u0631 \u0627\u0644\u0628\u064A\u0639 \u0641\u064A \u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0645\u0631\u0643\u0632\u064A \u0627\u0644\u0645\u0635\u0631\u064A ${rate} \u0641\u064A ${date}. \u0627\u0644\u0633\u0639\u0631 \u064A\u062A\u063A\u064A\u0631\u060C \u0641\u062A\u062D\u0642\u0642 \u0645\u0646\u0647 \u0642\u0628\u0644 \u0623\u0646 \u062A\u062D\u0633\u0628 \u0645\u064A\u0632\u0627\u0646\u064A\u062A\u0643.`,
+      egpSource: "\u0633\u0639\u0631 \u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0645\u0631\u0643\u0632\u064A \u0627\u0644\u0645\u0635\u0631\u064A",
+      axTitle: "\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u0645\u0635\u0631",
+      axMult: (n) => `${n} \u0645\u0631\u0629 \u0631\u0627\u062A\u0628 \u0641\u0646\u064A \u0627\u0644\u0623\u0634\u0639\u0629 \u0641\u064A \u0645\u0635\u0631`,
+      axEgypt: (v) => `\u0645\u0635\u0631: ${v} \u0634\u0647\u0631\u064A\u064B\u0627`,
+      axLeft: "\u0627\u0644\u0645\u062A\u0628\u0642\u064A \u0634\u0647\u0631\u064A\u064B\u0627 \u0628\u0639\u062F \u0627\u0644\u0645\u0639\u064A\u0634\u0629 \u0647\u0646\u0627\u0643",
+      axShort: "\u0627\u0644\u0639\u062C\u0632 \u0627\u0644\u0634\u0647\u0631\u064A \u0628\u0639\u062F \u0627\u0644\u0645\u0639\u064A\u0634\u0629 \u0647\u0646\u0627\u0643",
+      axBeforeTax: "\u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u064A\u0628\u0629.",
+      axNoTax: "\u0644\u0627 \u0636\u0631\u064A\u0628\u0629 \u062F\u062E\u0644 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u062A\u0628 \u0647\u0646\u0627\u060C \u0641\u0647\u0630\u0627 \u0645\u0627 \u064A\u0635\u0644 \u0625\u0644\u064A\u0643.",
+      axLowTax: "\u0636\u0631\u064A\u0628\u0629 \u0627\u0644\u062F\u062E\u0644 \u0647\u0646\u0627 \u0645\u0646\u062E\u0641\u0636\u0629.",
+      axBase: "\u0631\u0642\u0645 \u0645\u0635\u0631 \u0647\u0648 \u0623\u062F\u0646\u0649 \u0645\u0627 \u062A\u0639\u0644\u0646\u0647 \u0645\u0633\u062A\u0634\u0641\u064A\u0627\u062A \u0627\u0644\u0642\u0627\u0647\u0631\u0629 \u0648\u0623\u062F\u0646\u0649 \u0634\u0631\u064A\u062D\u0629 \u0641\u064A \u0645\u0633\u062D \u0627\u0644\u0631\u0648\u0627\u062A\u0628. \u0644\u0627 \u064A\u0648\u062C\u062F \u062C\u062F\u0648\u0644 \u0631\u0633\u0645\u064A \u0645\u0646\u0634\u0648\u0631 \u0644\u0644\u0645\u0647\u0646\u0629\u060C \u0641\u0647\u0648 \u062D\u062F \u0623\u062F\u0646\u0649 \u0648\u0644\u064A\u0633 \u0645\u062A\u0648\u0633\u0637\u064B\u0627.",
+      axSrc: "\u0645\u0635\u0627\u062F\u0631 \u0631\u0642\u0645 \u0645\u0635\u0631",
       sortBy: "\u062A\u0631\u062A\u064A\u0628 \u062D\u0633\u0628",
       sortHint: "\u0627\u0636\u063A\u0637 \u0639\u0644\u0649 \u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0639\u0645\u0648\u062F \u0644\u0644\u062A\u0631\u062A\u064A\u0628\u060C \u0648\u0645\u0631\u0629 \u0623\u062E\u0631\u0649 \u0644\u0639\u0643\u0633\u0647.",
       sortAsc: "\u0645\u0646 \u0627\u0644\u0623\u0642\u0644",
@@ -16098,13 +16149,21 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thExam, className: "rt-opt", children: c.examShort }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thLang, children: c.langShort }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thSalary, children: c.salaryShort }),
-            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thCost, className: "rt-est", children: usdFull(f2.budgetUSD, lang) }),
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("td", { "data-label": t.thCost, className: "rt-est", children: [
+              usdFull(f2.budgetUSD, lang),
+              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rt-egp", children: egpText(f2.budgetUSD, lang) })
+            ] }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thTimeEst, className: "rt-est", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: months(c) }) }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("td", { "data-label": t.thCover, className: "rt-est", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: `\xD7${(f2.salaryUSD / 12 / f2.livingUSD).toFixed(1)}` }) })
           ] }, c.id);
         }) })
       ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rt-table-note", children: t.monthsNote })
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rt-table-note", children: t.monthsNote }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rt-table-note rt-egp-note", children: [
+        t.egpNote(USD_EGP.rateText[lang], USD_EGP.date[lang]),
+        " ",
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: USD_EGP.url, target: "_blank", rel: "noreferrer", children: t.egpSource })
+      ] })
     ] });
   }
   function FitFinder() {
@@ -16314,6 +16373,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     ] : [];
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Do, { title: g.title, fact: t.fact, intro: g.intro }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(PrintButton, {}),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: g.before, tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(zo, { children: g.note }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: g.label, heading: g.chatHeading, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-guide", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-guide-log", ref: logRef, "aria-live": "polite", children: [
@@ -16364,7 +16424,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           chips.map((c) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "rt-chip", onClick: c.run, children: c.label }, c.label)),
           step !== "stage" && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "rt-chip rt-chip-quiet", onClick: restart, children: g.restart })
         ] })
-      ] }) })
+      ] }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(PrintFoot, {})
     ] });
   }
   function Compare() {
@@ -16404,6 +16465,61 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       return () => cancelAnimationFrame(raf);
     }, [target, ms2]);
     return value;
+  }
+  function AgainstEgypt({ id: id2 }) {
+    const { lang, t } = (0, import_react30.useContext)(Ctx);
+    const f2 = FIT[id2];
+    const monthly = f2.salaryUSD / 12;
+    const left = monthly - f2.livingUSD;
+    const mult = monthly * USD_EGP.sell / EGYPT_PAY.monthlyEGP;
+    const noTax = NO_TAX.indexOf(id2) >= 0;
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-ax", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rt-ax-tag", children: t.axTitle }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-ax-row", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rt-ax-big", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: t.axMult(mult.toFixed(1)) }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rt-ax-sub", children: t.axEgypt(egpAmount(EGYPT_PAY.monthlyEGP, lang)) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-ax-row", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rt-ax-lbl", children: left < 0 ? t.axShort : t.axLeft }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "rt-ax-val", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", children: (left < 0 ? "-$" : "$") + Math.abs(Math.round(left)).toLocaleString("en-US") }),
+          " \xB7 ",
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: egpAmount(Math.abs(left) * USD_EGP.sell, lang) })
+        ] })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "rt-ax-note", children: noTax ? t.axNoTax : t.axBeforeTax + (id2 === "singapore" ? " " + t.axLowTax : "") }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rt-ax-note", children: [
+        t.axBase,
+        " ",
+        EGYPT_PAY.sources.map((s2, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+          i > 0 ? " \xB7 " : "",
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: s2.url, target: "_blank", rel: "noreferrer", children: s2[lang] })
+        ] }, s2.url))
+      ] })
+    ] });
+  }
+  function EgpStrip({ id: id2 }) {
+    const { lang, t } = (0, import_react30.useContext)(Ctx);
+    const f2 = FIT[id2];
+    const label = lang === "ar" ? "\u0628\u0627\u0644\u062C\u0646\u064A\u0647 \u0627\u0644\u0645\u0635\u0631\u064A" : "In Egyptian pounds";
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rt-egp-line", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "rt-egp-tag", children: label }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+        t.numStartup,
+        ": ",
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: egpText(f2.budgetUSD, lang) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+        t.numSalary,
+        ": ",
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: egpText(f2.salaryUSD, lang) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+        t.numLiving,
+        ": ",
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: egpText(f2.livingUSD, lang) })
+      ] })
+    ] });
   }
   function NumberStrip({ id: id2 }) {
     const { lang, t } = (0, import_react30.useContext)(Ctx);
@@ -16462,7 +16578,10 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     const { lang, t } = (0, import_react30.useContext)(Ctx);
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(CountrySwitcher, { current: c.id }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rt-crumb", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Link, { to: "/", children: t.crumb }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-crumbrow", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rt-crumb", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Link, { to: "/", children: t.crumb }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(PrintButton, {})
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(
         Do,
         {
@@ -16486,7 +16605,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(NumberStrip, { id: c.id }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(jo, { children: t.numNote }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(EgpStrip, { id: c.id }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(AgainstEgypt, { id: c.id }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(jo, { children: [
+        t.numNote,
+        " ",
+        t.egpNote(USD_EGP.rateText[lang], USD_EGP.date[lang]),
+        " ",
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { className: "rt-egp-link", href: USD_EGP.url, target: "_blank", rel: "noreferrer", children: t.egpSource })
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.stepsLabel, heading: t.stepsHeading, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Go, { items: c.steps }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.docsLabel, heading: t.docsHeading, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { items: c.docs }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Fo, { label: t.examLabel, heading: t.examHeading, children: c.exam ? /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Qe2, { items: [
@@ -16544,7 +16671,41 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Fo, { label: t.verifyLabel, heading: t.verifyHeading, children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ul", { className: "rt-sources", children: c.sources.map((s) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(nn, { href: s.url, children: s.label }) }, s.url)) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ko, { title: t.thinTitle, tone: "note", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { items: c.thin }) })
-      ] })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(PrintFoot, { c })
+    ] });
+  }
+  function PrintButton() {
+    const { lang } = (0, import_react30.useContext)(Ctx);
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rt-printrow rt-noprint", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("button", { type: "button", className: "rt-printbtn", onClick: () => {
+      window.print();
+    }, children: lang === "ar" ? "\u0637\u0628\u0627\u0639\u0629 \u0623\u0648 \u062D\u0641\u0638 PDF" : "Print or save as PDF" }) });
+  }
+  function PrintFoot({ c }) {
+    const { lang } = (0, import_react30.useContext)(Ctx);
+    const ar = lang === "ar";
+    const rate = USD_EGP.rateText[lang];
+    const date = USD_EGP.date[lang];
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "rt-printonly", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "rt-pf-title", children: [
+        SITE_NAME,
+        " \xB7 radroute.github.io"
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: c ? ar ? `\u0627\u0644\u062F\u0648\u0644\u0629: ${c.ar} \xB7 \u0622\u062E\u0631 \u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u062C\u0647\u0627\u062A \u0627\u0644\u0631\u0633\u0645\u064A\u0629: ${CHECKED_AR}` : `Country: ${c.en} \xB7 Last checked against official sources: ${CHECKED}` : ar ? `\u0622\u062E\u0631 \u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u062C\u0647\u0627\u062A \u0627\u0644\u0631\u0633\u0645\u064A\u0629: ${CHECKED_AR}` : `Last checked against official sources: ${CHECKED}` }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { children: [
+        ar ? `\u0633\u0639\u0631 \u0627\u0644\u0635\u0631\u0641: \u0627\u0644\u062C\u0646\u064A\u0647 \u0627\u0644\u0645\u0635\u0631\u064A \u0628\u0633\u0639\u0631 \u0627\u0644\u0628\u064A\u0639 \u0641\u064A \u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0645\u0631\u0643\u0632\u064A \u0627\u0644\u0645\u0635\u0631\u064A ${rate} \u0641\u064A ${date}. \u0627\u0644\u0633\u0639\u0631 \u064A\u062A\u063A\u064A\u0631\u060C \u0641\u062A\u062D\u0642\u0642 \u0645\u0646\u0647 \u0642\u0628\u0644 \u0623\u0646 \u062A\u062D\u0633\u0628 \u0645\u064A\u0632\u0627\u0646\u064A\u062A\u0643. ` : `Exchange rate: Egyptian pounds at the Central Bank of Egypt sell rate of ${rate} on ${date}. The rate moves, so check it before you budget. `,
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", className: "rt-pf-url", children: USD_EGP.url })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { children: [
+        ar ? "\u0645\u0635\u0627\u062F\u0631 \u0631\u0627\u062A\u0628 \u0641\u0646\u064A \u0627\u0644\u0623\u0634\u0639\u0629 \u0641\u064A \u0645\u0635\u0631: " : "Egyptian radiographer pay sources: ",
+        EGYPT_PAY.sources.map((s, i) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { children: [
+          i > 0 ? " \xB7 " : "",
+          s[lang],
+          " \u2014 ",
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { dir: "ltr", className: "rt-pf-url", children: s.url })
+        ] }, s.url))
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { children: ar ? "\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0645\u0643\u062A\u0648\u0628 \u0639\u0644\u064A\u0647\u0627 \u062A\u0642\u062F\u064A\u0631 \u0647\u064A \u062A\u0642\u062F\u064A\u0631\u0627\u062A \u0648\u0644\u064A\u0633\u062A \u0623\u0631\u0642\u0627\u0645\u064B\u0627 \u0631\u0633\u0645\u064A\u0629\u060C \u0648\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0645\u0646\u0633\u0648\u0628\u0629 \u0625\u0644\u0649 \u062C\u0647\u062A\u0647\u0627 \u0641\u064A \u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0645\u0635\u0627\u062F\u0631 \u0623\u0639\u0644\u0627\u0647. \u0644\u0627 \u062A\u0639\u062A\u0645\u062F \u0639\u0644\u0649 \u0647\u0630\u0647 \u0627\u0644\u0648\u0631\u0642\u0629 \u0648\u062D\u062F\u0647\u0627 \u0641\u064A \u0642\u0631\u0627\u0631 \u0633\u0641\u0631: \u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u062C\u0647\u0629 \u0627\u0644\u0631\u0633\u0645\u064A\u0629 \u0644\u0644\u062F\u0648\u0644\u0629 \u0642\u0628\u0644 \u0623\u0646 \u062A\u062F\u0641\u0639 \u0623\u0648 \u062A\u0633\u0627\u0641\u0631." : "Figures marked as estimates are estimates, not official numbers; official figures are credited to their regulator in the source list above. Do not rely on this sheet alone for a decision to move: check the country's regulator before you pay or travel." })
     ] });
   }
   function EgyptPage() {
@@ -16793,7 +16954,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Route, { path: "/egypt", element: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(EgyptPage, {}) }),
         IDS.map((id2) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Route, { path: `/d/${id2}`, element: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(CountryPage, { c: rows[id2] }) }, id2))
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Xo, { children: t.checkedLine })
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "rt-closing-wrap", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Xo, { children: t.checkedLine }) })
     ] }) });
   }
 

@@ -5175,6 +5175,14 @@ body {
   }
   .rt-table tbody td {
     font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .rt-table tbody td .rt-egp {
+    flex: 0 0 100%;
+    margin: 2px 0 0 calc(42% + 12px);
+  }
+  html[dir=rtl] .rt-table tbody td .rt-egp {
+    margin: 2px calc(42% + 12px) 0 0;
   }
   .rt-table tbody .rt-opt {
     display: none;
@@ -6317,6 +6325,333 @@ html[data-theme=dark] .rt-pick:hover {
       opacity: 1;
       transform: translate(-50%, -50%) scale(1);
     }
+  }
+}
+.rt-egp {
+  display: block;
+  margin-top: 3px;
+  font-size: 11.5px;
+  line-height: 15px;
+  color: var(--ds-ink-2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.rt-egp-note {
+  color: var(--ds-ink-4);
+}
+.rt-egp-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.rt-egp-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 12px;
+  background: var(--ds-raised);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--ds-ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.rt-egp-line bdi {
+  color: var(--ds-ink);
+  font-weight: 600;
+}
+.rt-egp-tag {
+  font-size: 11px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--ds-ink-4);
+}
+html[dir=rtl] .rt-egp-tag {
+  letter-spacing: 0;
+}
+.rt-egp-when {
+  flex-basis: 100%;
+  font-size: 11.5px;
+  line-height: 17px;
+  color: var(--ds-ink-4);
+}
+.rt-egp-when a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (max-width: 560px) {
+  .rt-egp-line {
+    gap: 2px 12px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+  }
+  .rt-egp {
+    font-size: 11px;
+  }
+}
+.rt-egp-line {
+  margin-bottom: 4px;
+}
+.rt-egp-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.rt-ax {
+  margin: 16px 0 0;
+  padding: 14px;
+  border: 1px solid var(--ds-hairline);
+  border-radius: 12px;
+  background: var(--ds-raised);
+}
+.rt-ax-tag {
+  font-size: 11px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--ds-ink-4);
+  margin-bottom: 8px;
+}
+html[dir=rtl] .rt-ax-tag {
+  letter-spacing: 0;
+}
+.rt-ax-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0 0 6px;
+}
+.rt-ax-big {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ds-ink);
+}
+.rt-ax-sub {
+  font-size: 12.5px;
+  color: var(--ds-ink-2);
+}
+.rt-ax-lbl {
+  flex: 0 0 auto;
+  font-size: 12.5px;
+  color: var(--ds-ink-2);
+}
+.rt-ax-val {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ds-ink);
+  font-variant-numeric: tabular-nums;
+}
+.rt-ax-note {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 17px;
+  color: var(--ds-ink-4);
+}
+.rt-ax-note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (max-width: 560px) {
+  .rt-ax {
+    padding: 12px;
+  }
+  .rt-ax-big {
+    font-size: 15px;
+  }
+}
+.rt-crumbrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 4px 0 8px;
+}
+.rt-crumbrow .rt-crumb {
+  margin: 0;
+}
+.rt-printrow {
+  display: flex;
+  margin: 0;
+}
+.rt-printbtn {
+  min-height: 34px;
+  padding: 0 12px;
+  font: inherit;
+  font-size: 12px;
+  color: var(--ds-ink-2);
+  background: var(--ds-page);
+  border: 1px solid var(--ds-hairline);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.rt-printbtn:hover {
+  border-color: var(--ds-ink-4);
+}
+.rt-printonly {
+  display: none;
+}
+@media print {
+  @page {
+    margin: 14mm 13mm;
+  }
+  html,
+  html[data-theme=dark],
+  body {
+    background: #fff !important;
+    color-scheme: light !important;
+  }
+  body,
+  body * {
+    color: #111 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .rt-topbar,
+  .rt-switcher,
+  .rt-crumb,
+  .rt-chips,
+  .rt-band,
+  .rt-hero-img,
+  .rt-ctas,
+  .rt-noprint,
+  .file-nav,
+  .rt-map-wrap,
+  .rt-theme,
+  .rt-lang,
+  .rt-guide-input,
+  .rt-guide-send {
+    display: none !important;
+  }
+  a {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+  a[href^=http]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    color: #555 !important;
+    font-weight: 400;
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+    text-align: left;
+  }
+  h1 {
+    font-size: 19pt;
+    line-height: 1.2;
+    margin: 0 0 6pt;
+  }
+  h2 {
+    font-size: 12.5pt;
+    margin: 14pt 0 4pt;
+    break-after: avoid;
+  }
+  h3 {
+    font-size: 11pt;
+    margin: 10pt 0 3pt;
+    break-after: avoid;
+  }
+  p,
+  li,
+  td,
+  th,
+  span,
+  div {
+    font-size: 9.8pt;
+    line-height: 1.45;
+  }
+  ul,
+  ol {
+    padding-inline-start: 14pt;
+  }
+  .rt-card,
+  .rt-callout,
+  .rt-ax,
+  .rt-gcard,
+  .rt-pick,
+  .rt-result,
+  .rt-hero {
+    border: 1px solid #bbb !important;
+    border-radius: 6pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 8pt 10pt;
+    margin: 0 0 8pt;
+  }
+  .rt-hero {
+    border: 0 !important;
+    padding: 0;
+  }
+  .rt-table {
+    min-width: 0;
+    font-size: 8.6pt;
+  }
+  .rt-scroll {
+    overflow: visible !important;
+    border: 0;
+  }
+  .rt-table th,
+  .rt-table td {
+    border-top: 1px solid #ddd;
+  }
+  .rt-egp,
+  .rt-egp-tag {
+    color: #333 !important;
+  }
+  .rt-guide-log {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .rt-closing-wrap {
+    display: none !important;
+  }
+  .rt-pf-url {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+  }
+  .rt-printonly {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
+  .rt-printonly {
+    display: block !important;
+    border-top: 1.5pt solid #333;
+    margin-top: 14pt;
+    padding-top: 7pt;
+    break-inside: avoid;
+  }
+  .rt-printonly p {
+    font-size: 8.4pt;
+    line-height: 1.4;
+    margin: 0 0 3pt;
+    color: #333 !important;
+  }
+  .rt-printonly .rt-pf-title {
+    font-weight: 700;
+    font-size: 9.4pt;
+    color: #111 !important;
   }
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
