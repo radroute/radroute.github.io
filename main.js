@@ -12544,7 +12544,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var canada_default = "./assets/U62O67VD.jpg";
 
   // src/photos/countries/germany.jpg
-  var germany_default = "./assets/4VY2R7GP.jpg";
+  var germany_default = "./assets/JQWCPMMS.jpg";
 
   // src/photos/countries/ireland.jpg
   var ireland_default = "./assets/Q6OSG4ME.jpg";
